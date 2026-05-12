@@ -42,6 +42,7 @@ A service marketplace mobile app (similar to TaskRabbit/Fiverr for Nigerian serv
 
 ```bash
 npm install
+npm install expo-asset
 npx expo start
 ```
 
